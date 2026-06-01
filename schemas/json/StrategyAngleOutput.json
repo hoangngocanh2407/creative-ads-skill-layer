@@ -1,0 +1,175 @@
+{
+  "$defs": {
+    "Angle": {
+      "description": "A single creative angle (Blueprint D10).",
+      "properties": {
+        "angle_id": {
+          "title": "Angle Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "big_idea": {
+          "title": "Big Idea",
+          "type": "string"
+        },
+        "hook": {
+          "title": "Hook",
+          "type": "string"
+        },
+        "proof_points": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Proof Points",
+          "type": "array"
+        },
+        "emotional_driver": {
+          "title": "Emotional Driver",
+          "type": "string"
+        },
+        "target_segment": {
+          "title": "Target Segment",
+          "type": "string"
+        },
+        "suggested_channel": {
+          "title": "Suggested Channel",
+          "type": "string"
+        },
+        "cta": {
+          "title": "Cta",
+          "type": "string"
+        },
+        "scores": {
+          "$ref": "#/$defs/AngleScores"
+        },
+        "weighted_score": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Weighted Score",
+          "type": "number"
+        },
+        "rationale": {
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "angle_id",
+        "name",
+        "big_idea",
+        "hook",
+        "emotional_driver",
+        "target_segment",
+        "suggested_channel",
+        "cta",
+        "scores",
+        "weighted_score",
+        "rationale"
+      ],
+      "title": "Angle",
+      "type": "object"
+    },
+    "AngleScores": {
+      "description": "The 6 rubric dimensions, each scored as an integer 1-5.",
+      "properties": {
+        "insight_depth": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Insight Depth",
+          "type": "integer"
+        },
+        "hook_strength": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Hook Strength",
+          "type": "integer"
+        },
+        "differentiation": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Differentiation",
+          "type": "integer"
+        },
+        "audience_fit": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Audience Fit",
+          "type": "integer"
+        },
+        "proof": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Proof",
+          "type": "integer"
+        },
+        "action_clarity": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Action Clarity",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "insight_depth",
+        "hook_strength",
+        "differentiation",
+        "audience_fit",
+        "proof",
+        "action_clarity"
+      ],
+      "title": "AngleScores",
+      "type": "object"
+    },
+    "Strategy": {
+      "description": "Campaign strategy framing the angles.",
+      "properties": {
+        "objective": {
+          "title": "Objective",
+          "type": "string"
+        },
+        "funnel_stage": {
+          "title": "Funnel Stage",
+          "type": "string"
+        },
+        "channels": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Channels",
+          "type": "array"
+        }
+      },
+      "required": [
+        "objective",
+        "funnel_stage"
+      ],
+      "title": "Strategy",
+      "type": "object"
+    }
+  },
+  "description": "Output payload: a strategy plus EXACTLY 5 ranked angles.",
+  "properties": {
+    "strategy": {
+      "$ref": "#/$defs/Strategy"
+    },
+    "angles": {
+      "items": {
+        "$ref": "#/$defs/Angle"
+      },
+      "maxItems": 5,
+      "minItems": 5,
+      "title": "Angles",
+      "type": "array"
+    }
+  },
+  "required": [
+    "strategy",
+    "angles"
+  ],
+  "title": "StrategyAngleOutput",
+  "type": "object"
+}

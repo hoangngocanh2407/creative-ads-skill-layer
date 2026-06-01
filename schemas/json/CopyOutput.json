@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "Email": {
+      "properties": {
+        "angle_id": {
+          "minLength": 1,
+          "title": "Angle Id",
+          "type": "string"
+        },
+        "subject": {
+          "minLength": 1,
+          "title": "Subject",
+          "type": "string"
+        },
+        "preview": {
+          "minLength": 1,
+          "title": "Preview",
+          "type": "string"
+        },
+        "body": {
+          "minLength": 1,
+          "title": "Body",
+          "type": "string"
+        }
+      },
+      "required": [
+        "angle_id",
+        "subject",
+        "preview",
+        "body"
+      ],
+      "title": "Email",
+      "type": "object"
+    },
+    "LandingHero": {
+      "properties": {
+        "angle_id": {
+          "minLength": 1,
+          "title": "Angle Id",
+          "type": "string"
+        },
+        "headline": {
+          "minLength": 1,
+          "title": "Headline",
+          "type": "string"
+        },
+        "subhead": {
+          "minLength": 1,
+          "title": "Subhead",
+          "type": "string"
+        }
+      },
+      "required": [
+        "angle_id",
+        "headline",
+        "subhead"
+      ],
+      "title": "LandingHero",
+      "type": "object"
+    },
+    "MetaAd": {
+      "properties": {
+        "angle_id": {
+          "minLength": 1,
+          "title": "Angle Id",
+          "type": "string"
+        },
+        "primary_text": {
+          "minLength": 1,
+          "title": "Primary Text",
+          "type": "string"
+        },
+        "headline": {
+          "minLength": 1,
+          "title": "Headline",
+          "type": "string"
+        },
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "angle_id",
+        "primary_text",
+        "headline",
+        "description"
+      ],
+      "title": "MetaAd",
+      "type": "object"
+    }
+  },
+  "description": "Exactly 3 variants for each of the 3 MUST formats.",
+  "properties": {
+    "meta_ads": {
+      "items": {
+        "$ref": "#/$defs/MetaAd"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "title": "Meta Ads",
+      "type": "array"
+    },
+    "emails": {
+      "items": {
+        "$ref": "#/$defs/Email"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "title": "Emails",
+      "type": "array"
+    },
+    "landing_heroes": {
+      "items": {
+        "$ref": "#/$defs/LandingHero"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "title": "Landing Heroes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "meta_ads",
+    "emails",
+    "landing_heroes"
+  ],
+  "title": "CopyOutput",
+  "type": "object"
+}

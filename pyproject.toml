@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creative-ads-skill-layer"
+version = "0.1.0"
+description = "An MCP server packaging a creative campaign loop as plug-and-play skills (Model A: server never calls an LLM)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hoang Ngoc Anh" }]
+keywords = ["mcp", "creative", "ads", "campaign", "skills"]
+dependencies = [
+    "mcp>=1.0",
+    "pydantic>=2",
+    "pandas",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+creative-ads-server = "server.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "server*",
+    "skills*",
+    "schemas*",
+    "resources*",
+    "examples*",
+    "tests*",
+    "docs*",
+]

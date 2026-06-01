@@ -1,0 +1,128 @@
+{
+  "description": "The campaign state the harness owns and threads through the loop.\n\nInputs are supplied by the harness; accumulated outputs are appended as\nthe loop runs and are therefore all optional. The server is stateless —\nthis model only describes/validates the shape, it never stores state.",
+  "properties": {
+    "brand_brief": {
+      "title": "Brand Brief",
+      "type": "string"
+    },
+    "product_info": {
+      "title": "Product Info",
+      "type": "string"
+    },
+    "goal": {
+      "title": "Goal",
+      "type": "string"
+    },
+    "target_audience": {
+      "default": "",
+      "title": "Target Audience",
+      "type": "string"
+    },
+    "constraints": {
+      "default": "",
+      "title": "Constraints",
+      "type": "string"
+    },
+    "competitor_links": {
+      "items": {},
+      "title": "Competitor Links",
+      "type": "array"
+    },
+    "prior_creative": {
+      "items": {},
+      "title": "Prior Creative",
+      "type": "array"
+    },
+    "language": {
+      "default": "en",
+      "enum": [
+        "en",
+        "vi"
+      ],
+      "title": "Language",
+      "type": "string"
+    },
+    "research": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Research"
+    },
+    "audience_profile": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Audience Profile"
+    },
+    "strategy": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Strategy"
+    },
+    "angles": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Angles"
+    },
+    "copy": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Copy"
+    },
+    "test_plan": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Test Plan"
+    },
+    "performance": {
+      "anyOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Performance"
+    },
+    "iterations": {
+      "items": {},
+      "title": "Iterations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "brand_brief",
+    "product_info",
+    "goal"
+  ],
+  "title": "CampaignContext",
+  "type": "object"
+}

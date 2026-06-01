@@ -1,0 +1,108 @@
+{
+  "$defs": {
+    "AudienceSignal": {
+      "description": "A first-pass audience signal (the 'audience first-pass').",
+      "properties": {
+        "pain": {
+          "title": "Pain",
+          "type": "string"
+        },
+        "motivation": {
+          "title": "Motivation",
+          "type": "string"
+        },
+        "objection": {
+          "title": "Objection",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pain",
+        "motivation",
+        "objection"
+      ],
+      "title": "AudienceSignal",
+      "type": "object"
+    },
+    "CompetitorPositioning": {
+      "description": "How one competitor is positioned, inferred from provided inputs.",
+      "properties": {
+        "competitor": {
+          "title": "Competitor",
+          "type": "string"
+        },
+        "positioning": {
+          "title": "Positioning",
+          "type": "string"
+        },
+        "strengths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Strengths",
+          "type": "array"
+        },
+        "weaknesses": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Weaknesses",
+          "type": "array"
+        }
+      },
+      "required": [
+        "competitor",
+        "positioning"
+      ],
+      "title": "CompetitorPositioning",
+      "type": "object"
+    }
+  },
+  "description": "Output payload for the research skill.\n\n``model_json_schema()`` of this model is what ``render()`` embeds (the\nTIP-002/003 contract), and the same model validates golden output later.\n``market_summary`` is the only required field so a thin/empty brief still\nyields a sparse-but-valid result (AC3); list fields default to empty.",
+  "properties": {
+    "market_summary": {
+      "title": "Market Summary",
+      "type": "string"
+    },
+    "trends": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Trends",
+      "type": "array"
+    },
+    "competitor_positioning": {
+      "items": {
+        "$ref": "#/$defs/CompetitorPositioning"
+      },
+      "title": "Competitor Positioning",
+      "type": "array"
+    },
+    "messaging_patterns": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Messaging Patterns",
+      "type": "array"
+    },
+    "whitespace_gaps": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Whitespace Gaps",
+      "type": "array"
+    },
+    "audience_signals": {
+      "items": {
+        "$ref": "#/$defs/AudienceSignal"
+      },
+      "title": "Audience Signals",
+      "type": "array"
+    }
+  },
+  "required": [
+    "market_summary"
+  ],
+  "title": "ResearchOutput",
+  "type": "object"
+}

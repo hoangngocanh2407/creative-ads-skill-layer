@@ -1,0 +1,233 @@
+{
+  "$defs": {
+    "Ranked": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "metric": {
+          "title": "Metric",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "id",
+        "metric"
+      ],
+      "title": "Ranked",
+      "type": "object"
+    },
+    "RowMetrics": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "dimensions": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Dimensions",
+          "type": "object"
+        },
+        "impressions": {
+          "title": "Impressions",
+          "type": "number"
+        },
+        "clicks": {
+          "title": "Clicks",
+          "type": "number"
+        },
+        "spend": {
+          "title": "Spend",
+          "type": "number"
+        },
+        "conversions": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conversions"
+        },
+        "revenue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Revenue"
+        },
+        "ctr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ctr"
+        },
+        "cpc": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cpc"
+        },
+        "cpm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cpm"
+        },
+        "conversion_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conversion Rate"
+        },
+        "cpa": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cpa"
+        },
+        "roas": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Roas"
+        },
+        "low_volume": {
+          "default": false,
+          "title": "Low Volume",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "impressions",
+        "clicks",
+        "spend"
+      ],
+      "title": "RowMetrics",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "rows_normalized": {
+      "title": "Rows Normalized",
+      "type": "integer"
+    },
+    "rank_metric": {
+      "title": "Rank Metric",
+      "type": "string"
+    },
+    "thresholds": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Thresholds",
+      "type": "object"
+    },
+    "metrics_by_row": {
+      "items": {
+        "$ref": "#/$defs/RowMetrics"
+      },
+      "title": "Metrics By Row",
+      "type": "array"
+    },
+    "top_performers": {
+      "items": {
+        "$ref": "#/$defs/Ranked"
+      },
+      "title": "Top Performers",
+      "type": "array"
+    },
+    "bottom_performers": {
+      "items": {
+        "$ref": "#/$defs/Ranked"
+      },
+      "title": "Bottom Performers",
+      "type": "array"
+    },
+    "low_volume_flagged": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Low Volume Flagged",
+      "type": "array"
+    }
+  },
+  "required": [
+    "rows_normalized",
+    "rank_metric",
+    "thresholds",
+    "metrics_by_row",
+    "top_performers",
+    "bottom_performers",
+    "low_volume_flagged"
+  ],
+  "title": "PerformanceMetrics",
+  "type": "object"
+}

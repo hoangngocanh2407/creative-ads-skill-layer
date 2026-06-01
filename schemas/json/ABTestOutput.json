@@ -1,0 +1,89 @@
+{
+  "$defs": {
+    "TestVariant": {
+      "description": "The control or a challenger; differs only in the variable under test.",
+      "properties": {
+        "variant_id": {
+          "minLength": 1,
+          "title": "Variant Id",
+          "type": "string"
+        },
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "variant_id",
+        "description"
+      ],
+      "title": "TestVariant",
+      "type": "object"
+    }
+  },
+  "description": "A single decision-ready A/B test (one variable isolated).",
+  "properties": {
+    "hypothesis": {
+      "minLength": 1,
+      "title": "Hypothesis",
+      "type": "string"
+    },
+    "variable_under_test": {
+      "minLength": 1,
+      "title": "Variable Under Test",
+      "type": "string"
+    },
+    "control": {
+      "$ref": "#/$defs/TestVariant"
+    },
+    "variants": {
+      "items": {
+        "$ref": "#/$defs/TestVariant"
+      },
+      "minItems": 1,
+      "title": "Variants",
+      "type": "array"
+    },
+    "primary_metric": {
+      "minLength": 1,
+      "title": "Primary Metric",
+      "type": "string"
+    },
+    "secondary_metrics": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Secondary Metrics",
+      "type": "array"
+    },
+    "guardrail": {
+      "minLength": 1,
+      "title": "Guardrail",
+      "type": "string"
+    },
+    "decision_rule": {
+      "minLength": 1,
+      "title": "Decision Rule",
+      "type": "string"
+    },
+    "launch_checklist": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Launch Checklist",
+      "type": "array"
+    }
+  },
+  "required": [
+    "hypothesis",
+    "variable_under_test",
+    "control",
+    "variants",
+    "primary_metric",
+    "guardrail",
+    "decision_rule"
+  ],
+  "title": "ABTestOutput",
+  "type": "object"
+}

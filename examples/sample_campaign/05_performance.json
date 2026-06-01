@@ -1,0 +1,451 @@
+{
+  "brand_brief": "Aolu — reusable insulated water bottles for urban commuters who care about sustainability. Mission: make the sustainable choice the obvious one by proving, not just claiming, eco credentials.",
+  "product_info": "18oz double-wall stainless steel bottle; 24h cold / 12h hot; leak-proof cap; body made from certified recycled steel. Priced ~$35, below the premium incumbent.",
+  "goal": "Drive first purchases from eco-conscious commuters aged 25-40.",
+  "target_audience": "Urban commuters, 25-40, environmentally conscious, mid-to-high income, skeptical of vague 'green' claims.",
+  "constraints": "Modest launch budget; Meta + email are primary channels; every sustainability claim must be substantiated.",
+  "competitor_links": [
+    "https://hydropure.example",
+    "https://ecoflask.example"
+  ],
+  "language": "en",
+  "research": {
+    "market_summary": "The reusable bottle category is crowded but polarized between premium lifestyle brands and budget eco options. Aolu's recycled-steel body plus strong thermal performance positions it to win sustainability-minded commuters who still expect premium function. The goal of driving first purchases favors messaging that pairs credible eco proof with everyday commuter utility.",
+    "trends": [
+      "Shift from single-use to reusable driven by workplace and transit norms",
+      "Buyers increasingly scrutinize 'recycled' claims and want specifics",
+      "Thermal performance has become table-stakes, not a differentiator"
+    ],
+    "competitor_positioning": [
+      {
+        "competitor": "HydroPure",
+        "positioning": "Premium lifestyle hydration brand leaning on design and status",
+        "strengths": [
+          "Strong brand recognition",
+          "Premium retail presence"
+        ],
+        "weaknesses": [
+          "High price",
+          "Thin sustainability story"
+        ]
+      },
+      {
+        "competitor": "EcoFlask",
+        "positioning": "Budget eco-friendly option competing on price and green claims",
+        "strengths": [
+          "Low price",
+          "Broad availability"
+        ],
+        "weaknesses": [
+          "Perceived lower durability",
+          "Vague eco proof"
+        ]
+      }
+    ],
+    "messaging_patterns": [
+      "'Keeps drinks cold for 24 hours' repeated as a hero claim",
+      "Generic 'eco-friendly' badges without material specifics"
+    ],
+    "whitespace_gaps": [
+      "Credible, specific recycled-material proof (recycled steel) the premium player lacks",
+      "Premium function at a fairer price than the status brand"
+    ],
+    "audience_signals": [
+      {
+        "pain": "Wants to cut single-use plastic but distrusts vague green claims",
+        "motivation": "Feel responsible without sacrificing everyday function",
+        "objection": "Is 'recycled' real or just marketing?"
+      },
+      {
+        "pain": "Commute leaves drinks warm by mid-morning",
+        "motivation": "Reliable all-day temperature on the move",
+        "objection": "Premium bottles feel overpriced for what they do"
+      }
+    ]
+  },
+  "strategy": {
+    "objective": "Convert first-time eco-conscious commuters by pairing credible sustainability proof with everyday function.",
+    "funnel_stage": "Consideration to Conversion",
+    "channels": [
+      "Meta",
+      "Instagram",
+      "Email"
+    ]
+  },
+  "angles": [
+    {
+      "angle_id": "ANG-01",
+      "name": "Proof Over Promises",
+      "big_idea": "Earn trust by showing verifiable recycled-steel proof where rivals only say 'eco'.",
+      "hook": "Not just 'eco' — recycled steel you can actually verify.",
+      "proof_points": [
+        "Body made from certified recycled stainless steel",
+        "Published material sourcing"
+      ],
+      "emotional_driver": "Trust",
+      "target_segment": "Sceptical eco commuters who distrust vague green claims",
+      "suggested_channel": "Meta",
+      "cta": "See the proof",
+      "scores": {
+        "insight_depth": 5,
+        "hook_strength": 5,
+        "differentiation": 5,
+        "audience_fit": 4,
+        "proof": 4,
+        "action_clarity": 4
+      },
+      "weighted_score": 4.65,
+      "rationale": "Built on the real distrust insight and claims the recycled-proof whitespace neither competitor owns; strong hook and concrete proof, slightly broad audience."
+    },
+    {
+      "angle_id": "ANG-02",
+      "name": "Premium Function, Fair Price",
+      "big_idea": "Premium thermal performance without the status-brand markup.",
+      "hook": "All the performance of the status bottle. None of the status tax.",
+      "proof_points": [
+        "24h cold / 12h hot",
+        "Lower price than premium incumbent"
+      ],
+      "emotional_driver": "Smart pride",
+      "target_segment": "Value-seeking professionals comparing to premium brands",
+      "suggested_channel": "Meta",
+      "cta": "Compare and save",
+      "scores": {
+        "insight_depth": 5,
+        "hook_strength": 4,
+        "differentiation": 5,
+        "audience_fit": 4,
+        "proof": 4,
+        "action_clarity": 4
+      },
+      "weighted_score": 4.45,
+      "rationale": "Directly attacks HydroPure's price weakness — a clear differentiation play; solid proof, hook is strong but slightly familiar."
+    },
+    {
+      "angle_id": "ANG-03",
+      "name": "All-Day Cold on the Commute",
+      "big_idea": "Reliable temperature from first stop to last meeting.",
+      "hook": "Still ice-cold when your commute isn't.",
+      "proof_points": [
+        "Double-wall insulation",
+        "24-hour cold retention"
+      ],
+      "emotional_driver": "Reliability",
+      "target_segment": "Daily transit commuters",
+      "suggested_channel": "Instagram",
+      "cta": "Shop the commuter bottle",
+      "scores": {
+        "insight_depth": 4,
+        "hook_strength": 5,
+        "differentiation": 4,
+        "audience_fit": 5,
+        "proof": 3,
+        "action_clarity": 4
+      },
+      "weighted_score": 4.25,
+      "rationale": "Excellent scroll-stopping hook and perfect audience fit for commuters; function is table-stakes so differentiation and proof are moderate."
+    },
+    {
+      "angle_id": "ANG-04",
+      "name": "The Honest Eco Bottle",
+      "big_idea": "Radical transparency as the antidote to greenwashing.",
+      "hook": "We'll tell you exactly what it's made of.",
+      "proof_points": [
+        "Full material breakdown",
+        "No vague eco badges"
+      ],
+      "emotional_driver": "Integrity",
+      "target_segment": "Highly sceptical sustainability buyers",
+      "suggested_channel": "Email",
+      "cta": "Read the breakdown",
+      "scores": {
+        "insight_depth": 4,
+        "hook_strength": 4,
+        "differentiation": 4,
+        "audience_fit": 4,
+        "proof": 4,
+        "action_clarity": 3
+      },
+      "weighted_score": 3.9,
+      "rationale": "Strong integrity angle aligned to the distrust insight; balanced across dimensions but the CTA is softer and less immediate."
+    },
+    {
+      "angle_id": "ANG-05",
+      "name": "Carry Less Guilt",
+      "big_idea": "Make the sustainable choice feel effortless and good.",
+      "hook": "Hydrate without the plastic guilt.",
+      "proof_points": [
+        "Reusable, recycled body",
+        "Cuts single-use bottles"
+      ],
+      "emotional_driver": "Relief",
+      "target_segment": "Eco-aspirational commuters new to reusables",
+      "suggested_channel": "Instagram",
+      "cta": "Make the switch",
+      "scores": {
+        "insight_depth": 3,
+        "hook_strength": 4,
+        "differentiation": 3,
+        "audience_fit": 4,
+        "proof": 3,
+        "action_clarity": 4
+      },
+      "weighted_score": 3.45,
+      "rationale": "Emotionally resonant but a more familiar sustainability message, so insight and differentiation are lower than the leading angles."
+    }
+  ],
+  "copy": {
+    "meta_ads": [
+      {
+        "angle_id": "ANG-01",
+        "primary_text": "Most 'eco' bottles ask you to take their word for it. Aolu doesn't — our body is certified recycled steel, and we publish the proof.",
+        "headline": "Recycled steel you can verify",
+        "description": "Sustainability you don't take on faith."
+      },
+      {
+        "angle_id": "ANG-01",
+        "primary_text": "What does 'recycled' actually mean? At Aolu, it means a published sourcing trail for every bottle. No vague badges.",
+        "headline": "We show our sources",
+        "description": "Proof, not promises."
+      },
+      {
+        "angle_id": "ANG-01",
+        "primary_text": "Tired of greenwashed claims? So were we. That's why every Aolu bottle comes with verifiable recycled-steel proof.",
+        "headline": "The anti-greenwash bottle",
+        "description": "Verifiable from the inside out."
+      }
+    ],
+    "emails": [
+      {
+        "angle_id": "ANG-01",
+        "subject": "We'll show you the proof",
+        "preview": "What 'recycled' actually means at Aolu",
+        "body": "Plenty of bottles say 'eco'. We publish exactly what ours is made of: certified recycled stainless steel. See the breakdown and decide for yourself."
+      },
+      {
+        "angle_id": "ANG-01",
+        "subject": "No badges. Just sourcing.",
+        "preview": "The receipts behind our recycled steel",
+        "body": "Instead of a vague green badge, we share the sourcing trail for our recycled steel body — so 'sustainable' actually means something."
+      },
+      {
+        "angle_id": "ANG-01",
+        "subject": "Greenwashing? Not here.",
+        "preview": "Proof you can check yourself",
+        "body": "We built Aolu for people who are done taking eco claims on faith. Every bottle's recycled-steel proof is published and verifiable."
+      }
+    ],
+    "landing_heroes": [
+      {
+        "angle_id": "ANG-01",
+        "headline": "Not just 'eco'. Proven.",
+        "subhead": "Certified recycled steel, with the sourcing published."
+      },
+      {
+        "angle_id": "ANG-01",
+        "headline": "Proof, not promises",
+        "subhead": "See exactly what your bottle is made of."
+      },
+      {
+        "angle_id": "ANG-01",
+        "headline": "The bottle that shows its receipts",
+        "subhead": "Verifiable recycled steel — no greenwashing."
+      }
+    ]
+  },
+  "test_plan": {
+    "hypothesis": "We believe a proof-led headline for eco-conscious commuters will increase first-purchase conversion versus a benefit-led headline, measured by purchase conversion rate.",
+    "variable_under_test": "Meta ad headline framing (proof-led vs benefit-led)",
+    "control": {
+      "variant_id": "A-control",
+      "description": "Benefit-led headline: 'Premium function, fair price' (everything else held constant)."
+    },
+    "variants": [
+      {
+        "variant_id": "B-proof",
+        "description": "Proof-led headline: 'Recycled steel you can verify' (only the headline changes)."
+      }
+    ],
+    "primary_metric": "Purchase conversion rate (CVR)",
+    "secondary_metrics": [
+      "Click-through rate (CTR)",
+      "Cost per purchase (CPA)"
+    ],
+    "guardrail": "Run until each variant reaches at least 8,000 impressions and 200 clicks, and run for a minimum of 7 days before concluding.",
+    "decision_rule": "Ship the proof-led variant if its CVR beats the control by at least 10% (relative) at 95% confidence once guardrail volume is met; otherwise keep the control.",
+    "launch_checklist": [
+      "Confirm purchase tracking via pixel/CAPI is firing",
+      "Split budget evenly across the two variants",
+      "Use identical audience, placements, and schedule",
+      "Change only the headline; hold all other elements constant"
+    ]
+  },
+  "performance": {
+    "rows_normalized": 6,
+    "rank_metric": "roas",
+    "thresholds": {
+      "min_impressions": 1000,
+      "min_clicks": 20
+    },
+    "metrics_by_row": [
+      {
+        "id": "Proof - Verify steel",
+        "dimensions": {
+          "angle_id": "ANG-01",
+          "hook": "Recycled steel you can verify",
+          "audience": "eco commuters"
+        },
+        "impressions": 50000.0,
+        "clicks": 1200.0,
+        "spend": 600.0,
+        "conversions": 80.0,
+        "revenue": 4000.0,
+        "ctr": 0.024,
+        "cpc": 0.5,
+        "cpm": 12.0,
+        "conversion_rate": 0.0667,
+        "cpa": 7.5,
+        "roas": 6.67,
+        "low_volume": false
+      },
+      {
+        "id": "Fair price - benefit",
+        "dimensions": {
+          "angle_id": "ANG-02",
+          "hook": "Premium function fair price",
+          "audience": "value seekers"
+        },
+        "impressions": 42000.0,
+        "clicks": 900.0,
+        "spend": 540.0,
+        "conversions": 45.0,
+        "revenue": 2250.0,
+        "ctr": 0.0214,
+        "cpc": 0.6,
+        "cpm": 12.86,
+        "conversion_rate": 0.05,
+        "cpa": 12.0,
+        "roas": 4.17,
+        "low_volume": false
+      },
+      {
+        "id": "Cold all day - urgency",
+        "dimensions": {
+          "angle_id": "ANG-03",
+          "hook": "Still ice-cold at 5pm",
+          "audience": "commuters"
+        },
+        "impressions": 38000.0,
+        "clicks": 1100.0,
+        "spend": 500.0,
+        "conversions": 70.0,
+        "revenue": 3500.0,
+        "ctr": 0.0289,
+        "cpc": 0.45,
+        "cpm": 13.16,
+        "conversion_rate": 0.0636,
+        "cpa": 7.14,
+        "roas": 7.0,
+        "low_volume": false
+      },
+      {
+        "id": "Anti-greenwash - proof",
+        "dimensions": {
+          "angle_id": "ANG-01",
+          "hook": "The anti-greenwash bottle",
+          "audience": "skeptics"
+        },
+        "impressions": 9000.0,
+        "clicks": 150.0,
+        "spend": 220.0,
+        "conversions": 6.0,
+        "revenue": 240.0,
+        "ctr": 0.0167,
+        "cpc": 1.47,
+        "cpm": 24.44,
+        "conversion_rate": 0.04,
+        "cpa": 36.67,
+        "roas": 1.09,
+        "low_volume": false
+      },
+      {
+        "id": "Low spend test",
+        "dimensions": {
+          "angle_id": "ANG-02",
+          "hook": "Fair price retest",
+          "audience": "value seekers"
+        },
+        "impressions": 600.0,
+        "clicks": 8.0,
+        "spend": 30.0,
+        "conversions": 1.0,
+        "revenue": 50.0,
+        "ctr": 0.0133,
+        "cpc": 3.75,
+        "cpm": 50.0,
+        "conversion_rate": 0.125,
+        "cpa": 30.0,
+        "roas": 1.67,
+        "low_volume": true
+      },
+      {
+        "id": "Few clicks test",
+        "dimensions": {
+          "angle_id": "ANG-03",
+          "hook": "Cold all day retest",
+          "audience": "commuters"
+        },
+        "impressions": 5000.0,
+        "clicks": 12.0,
+        "spend": 80.0,
+        "conversions": 0.0,
+        "revenue": 0.0,
+        "ctr": 0.0024,
+        "cpc": 6.67,
+        "cpm": 16.0,
+        "conversion_rate": 0.0,
+        "cpa": null,
+        "roas": 0.0,
+        "low_volume": true
+      }
+    ],
+    "top_performers": [
+      {
+        "id": "Cold all day - urgency",
+        "metric": "roas",
+        "value": 7.0
+      },
+      {
+        "id": "Proof - Verify steel",
+        "metric": "roas",
+        "value": 6.67
+      },
+      {
+        "id": "Fair price - benefit",
+        "metric": "roas",
+        "value": 4.17
+      }
+    ],
+    "bottom_performers": [
+      {
+        "id": "Anti-greenwash - proof",
+        "metric": "roas",
+        "value": 1.09
+      },
+      {
+        "id": "Fair price - benefit",
+        "metric": "roas",
+        "value": 4.17
+      },
+      {
+        "id": "Proof - Verify steel",
+        "metric": "roas",
+        "value": 6.67
+      }
+    ],
+    "low_volume_flagged": [
+      "Low spend test",
+      "Few clicks test"
+    ]
+  }
+}

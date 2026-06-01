@@ -1,0 +1,26 @@
+{
+  "description": "Standard error envelope (e.g. when required inputs are missing).",
+  "properties": {
+    "error_code": {
+      "title": "Error Code",
+      "type": "string"
+    },
+    "message": {
+      "title": "Message",
+      "type": "string"
+    },
+    "missing_fields": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Missing Fields",
+      "type": "array"
+    }
+  },
+  "required": [
+    "error_code",
+    "message"
+  ],
+  "title": "ErrorOutput",
+  "type": "object"
+}

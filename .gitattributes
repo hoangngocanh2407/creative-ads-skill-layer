@@ -1,0 +1,14 @@
+# Normalize line endings to LF in the repo, auto-convert on checkout per-OS
+* text=auto eol=lf
+
+# Explicitly treat these as text
+*.py    text
+*.md    text
+*.json  text
+*.toml  text
+*.csv   text
+
+# Binary files (never modify)
+*.png   binary
+*.jpg   binary
+*.pdf   binary

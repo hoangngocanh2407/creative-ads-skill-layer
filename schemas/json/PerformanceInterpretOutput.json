@@ -1,0 +1,147 @@
+{
+  "$defs": {
+    "Attribution": {
+      "description": "Attributes an observed pattern to angle/hook/audience dimensions.",
+      "properties": {
+        "pattern": {
+          "minLength": 1,
+          "title": "Pattern",
+          "type": "string"
+        },
+        "angle_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Angle Id"
+        },
+        "hook": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hook"
+        },
+        "audience": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audience"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        }
+      },
+      "required": [
+        "pattern"
+      ],
+      "title": "Attribution",
+      "type": "object"
+    },
+    "IterationRecommendation": {
+      "properties": {
+        "recommendation": {
+          "minLength": 1,
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "rationale": {
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        },
+        "target_angle_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Angle Id"
+        },
+        "expected_metric_impact": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Metric Impact"
+        }
+      },
+      "required": [
+        "recommendation",
+        "rationale"
+      ],
+      "title": "IterationRecommendation",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "win_patterns": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Win Patterns",
+      "type": "array"
+    },
+    "lose_patterns": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Lose Patterns",
+      "type": "array"
+    },
+    "attributions": {
+      "items": {
+        "$ref": "#/$defs/Attribution"
+      },
+      "title": "Attributions",
+      "type": "array"
+    },
+    "iteration_recommendations": {
+      "items": {
+        "$ref": "#/$defs/IterationRecommendation"
+      },
+      "minItems": 1,
+      "title": "Iteration Recommendations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "iteration_recommendations"
+  ],
+  "title": "PerformanceInterpretOutput",
+  "type": "object"
+}

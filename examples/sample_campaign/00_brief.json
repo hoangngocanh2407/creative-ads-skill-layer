@@ -1,0 +1,12 @@
+{
+  "brand_brief": "Aolu — reusable insulated water bottles for urban commuters who care about sustainability. Mission: make the sustainable choice the obvious one by proving, not just claiming, eco credentials.",
+  "product_info": "18oz double-wall stainless steel bottle; 24h cold / 12h hot; leak-proof cap; body made from certified recycled steel. Priced ~$35, below the premium incumbent.",
+  "goal": "Drive first purchases from eco-conscious commuters aged 25-40.",
+  "target_audience": "Urban commuters, 25-40, environmentally conscious, mid-to-high income, skeptical of vague 'green' claims.",
+  "constraints": "Modest launch budget; Meta + email are primary channels; every sustainability claim must be substantiated.",
+  "competitor_links": [
+    "https://hydropure.example",
+    "https://ecoflask.example"
+  ],
+  "language": "en"
+}

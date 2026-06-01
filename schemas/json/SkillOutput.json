@@ -1,0 +1,29 @@
+{
+  "description": "Standard success envelope returned for every skill output.",
+  "properties": {
+    "skill_id": {
+      "title": "Skill Id",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "campaign_id": {
+      "title": "Campaign Id",
+      "type": "string"
+    },
+    "payload": {
+      "additionalProperties": true,
+      "title": "Payload",
+      "type": "object"
+    }
+  },
+  "required": [
+    "skill_id",
+    "version",
+    "campaign_id"
+  ],
+  "title": "SkillOutput",
+  "type": "object"
+}
